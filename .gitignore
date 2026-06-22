@@ -1,0 +1,14 @@
+# MAUI / .NET
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# macOS
+.DS_Store
+
+# Archivos temporales
+*.tmp
